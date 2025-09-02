@@ -1,0 +1,5 @@
+{
+  "name": "Generador de Contenido para Redes Sociales",
+  "description": "Una aplicación web para generar publicaciones creativas para redes sociales a partir de una palabra clave, utilizando la IA de Gemini.",
+  "requestFramePermissions": []
+}
